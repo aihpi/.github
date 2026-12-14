@@ -1,0 +1,20 @@
+name: Feature
+description: Suggest an idea for this project
+title: "feat: "
+labels: ["enhancement"]
+# Set this to the project of the repository, then remove the comment sign:
+body:
+  - type: markdown
+    attributes:
+      value: 'Write the title as a Conventional Commits message, for example `fix: keep the order of the results`. GitHub uses it for the branch name, the pull request and the squashed commit.'
+  - type: textarea
+    attributes:
+      label: What we want
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why we want it
+  - type: textarea
+    attributes:
+      label: How to implement and other infos
