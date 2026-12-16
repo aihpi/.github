@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.jpg" alt="KI-Servicezentrum Berlin-Brandenburg by Hasso-Plattner-Institut, funded by the Federal Ministry of Research, Technology and Space">
+  <img src="assets/header.jpg" alt="AI Service Centre at Hasso-Plattner-Institut, funded by the Federal Ministry of Research, Technology and Space">
 </div>
 
 <br>
@@ -15,7 +15,7 @@
 
 **Making artificial intelligence accessible for business, public administration, and society.**
 
-The AI Service Centre Berlin-Brandenburg (KI-Servicezentrum Berlin-Brandenburg) is a project at the Hasso Plattner Institute (HPI) in Potsdam and one of four AI service centres funded by the German [Federal Ministry of Research, Technology and Space (BMFTR)](https://www.bmftr.bund.de/EN). We help companies, public administration, and startups put AI into practice through advisory services, hands-on training, and access to our AI compute infrastructure. All of our offerings are free of charge.
+[KISENO – AI Service Center (KI-Servicezentrum am HPI)](https://kiseno.de/) is a project at the Hasso Plattner Institute (HPI) in Potsdam and one of four AI service centres funded by the German [Federal Ministry of Research, Technology and Space (BMFTR)](https://www.bmftr.bund.de/EN). We help companies, public administration, and startups put AI into practice through advisory services, hands-on training, and access to our AI compute infrastructure. All of our offerings are free of charge.
 
 This organization hosts the open source side of that work: workshop materials, prototypes from pilot projects with our partners, demos, and reusable tools.
 
@@ -55,4 +55,4 @@ Find out more on our website in [English](https://hpi.de/en/ai-service-centre/) 
 
 ---
 
-The AI Service Centre Berlin-Brandenburg is funded by the German [Federal Ministry of Research, Technology and Space (BMFTR)](https://www.bmftr.bund.de/EN) under the funding code 16IS22092.
+The AI Service Centre at HPI is funded by the German [Federal Ministry of Research, Technology and Space (BMFTR)](https://www.bmftr.bund.de/EN) under the funding code 16IS22092.
