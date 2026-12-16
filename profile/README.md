@@ -5,7 +5,7 @@
 <br>
 
 <p align="center">
-  <a href="https://hpi.de/ki-servicezentrum/"><img src="https://img.shields.io/badge/Website-hpi.de%2Fkisz-B1063A" alt="Website"></a>
+  <a href="https://kiseno.de/"><img src="https://img.shields.io/badge/Website-kiseno.de-B1063A" alt="Website"></a>
   <a href="https://hpi.de/registrierung/ai-service-center-newsletter/"><img src="https://img.shields.io/badge/Newsletter-subscribe-DD6108" alt="Newsletter"></a>
   <a href="https://www.eventbrite.de/o/ai-services-berlin-brandenburg-hpi-77903452433"><img src="https://img.shields.io/badge/Events-Eventbrite-F6A800" alt="Events"></a>
   <a href="https://www.linkedin.com/showcase/ai-hpi/"><img src="https://img.shields.io/badge/LinkedIn-AI%40HPI-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
